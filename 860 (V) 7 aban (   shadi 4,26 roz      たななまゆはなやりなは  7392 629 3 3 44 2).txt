@@ -8,6 +8,16 @@ vmess://eyJhZGQiOiJNciBARXNtYWlsX2EyMCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 
 
 
+vless://2f8c8649-fd73-413d-af90-b879c6958015@85a68b11c5473430.ZenQOr.iR:80?encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM&security=none&type=tcp&headerType=http&path=%2Fapi%2Fv1%2Fstream&host=tgju.org#%F0%9F%92%AB%20GR1%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%D9%87%D9%85%D9%87%20%D9%86%D8%AA%20%D9%87%D8%A7
+vless://2f8c8649-fd73-413d-af90-b879c6958015@44eb8a78f46f58f7.cHiPzARo.Ir:80?encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM&security=none&type=tcp&headerType=http&path=%2Fapi%2Fv1%2Fstream&host=tgju.org#%F0%9F%92%AB%20FI1%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%D9%87%D9%85%D9%87%20%D9%86%D8%AA%20%D9%87%D8%A7
+vless://2f8c8649-fd73-413d-af90-b879c6958015@c8c2af2b3057576d.sDdSAsk.Ir:8080?encryption=mlkem768x25519plus.native.0rtt.H64M-vcrJABLwg9tt4yaIbBBgkRwt7kEXQlxismNK2g&security=none&type=tcp&headerType=http&path=%2F&host=tgju.org#%F0%9F%92%AB%20GR1%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%D8%AA%D8%B3%D8%AA
+vless://2f8c8649-fd73-413d-af90-b879c6958015@g-input-1.kryvento.ir:443?encryption=none&security=tls&type=tcp&headerType=none&sni=g-output-1.kryvento.ir&fp=chrome&pcs=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&pinSHA256=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&alpn=h2%2Chttp%2F1.1#%F0%9F%92%AB%20GR2%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%D9%88%DB%8C%DA%98%D9%87%201
+vless://2f8c8649-fd73-413d-af90-b879c6958015@g-input-2.kryvento.ir:443?encryption=none&security=tls&type=tcp&headerType=none&sni=g-output-2.kryvento.ir&fp=chrome&pcs=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&pinSHA256=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&alpn=h2%2Chttp%2F1.1#%F0%9F%92%AB%20GR3%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%D9%88%DB%8C%DA%98%D9%87%202
+vless://2f8c8649-fd73-413d-af90-b879c6958015@g-input-3.kryvento.ir:443?encryption=none&security=tls&type=tcp&headerType=none&sni=g-output-3.kryvento.ir&fp=chrome&pcs=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&pinSHA256=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&alpn=h2%2Chttp%2F1.1#%F0%9F%92%AB%20GR4%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%D9%88%DB%8C%DA%98%D9%87%203
+vless://2f8c8649-fd73-413d-af90-b879c6958015@g-input-4.kryvento.ir:443?encryption=none&security=tls&type=tcp&headerType=none&sni=g-output-4.kryvento.ir&fp=chrome&pcs=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&pinSHA256=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&alpn=h2%2Chttp%2F1.1#%F0%9F%92%AB%20GR5%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%D9%88%DB%8C%DA%98%D9%87%204
+vless://2f8c8649-fd73-413d-af90-b879c6958015@f-input-1.kryvento.ir:443?encryption=none&security=tls&type=tcp&headerType=none&sni=f-output-1.kryvento.ir&fp=chrome&pcs=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&pinSHA256=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&alpn=h2%2Chttp%2F1.1#%F0%9F%92%AB%20FI2%20%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%D9%88%DB%8C%DA%98%D9%87%201
+
+
 
 
 
