@@ -13,7 +13,11 @@ vmess://eyJhZGQiOiJNciBARXNtYWlsX2EyMCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 
 
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206YnhIV3cxZVVBLzdJeU9KaWJCdkQ5R3FraGtsYnF2cTZUV2JPUkhUK3hsYz06b0dvandLb3cyZ1NQek1DejdabmwyeDJiWFBscFlGclpOd2xHaCsweTAvMD0@gertunel.mivran.ir:6696#%F0%9F%87%A9%F0%9F%87%AA%E2%94%8B%40Esmail_a20%E2%94%8B%20%E2%80%A2%20X1
-vless://2f8c8649-fd73-413d-af90-b879c6958015@48c459d730f732a8.ZenQOr.iR:80?security=none&encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM&host=tgju.org&headerType=http&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%E2%94%8B%40Esmail_a20%E2%94%8B%20%E2%80%A2%20X2
+
+
+vless://2f8c8649-fd73-413d-af90-b879c6958015@8b6a813d056f4cf3.ZenQOr.iR:80?security=none&encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM&host=tgju.org&headerType=http&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%E2%94%8B%40Esmail_a20%E2%94%8B%20%E2%80%A2%20X2
+
+
 vless://48c40891-20d1-e683-f84b-d40a03ac7a16@87.107.194.110:1631?path=%2F&security=none&encryption=none&type=httpupgrade#%F0%9F%87%A9%F0%9F%87%AA%E2%94%8B%40Esmail_a20%E2%94%8B%20%E2%80%A2%20X3
 vless://2f8c8649-fd73-413d-af90-b879c6958015@f7697760a9a32a65.rEvFUnA.iR:80?security=none&encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM&host=tgju.org&headerType=http&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%E2%94%8B%40Esmail_a20%E2%94%8B%20%E2%80%A2%20X4
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQVTdzMGJTa3VQQXRSSVlVcEFhVHdHSFFpT05MMTQ2aw@g2.al.4.arnibi.cyou:2032#%F0%9F%87%A9%F0%9F%87%AA%E2%94%8B%40Esmail_a20%E2%94%8B%20%E2%80%A2%20X5
